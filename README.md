@@ -8,6 +8,12 @@ LangGraph/Groq assistant that queries Neo4j through MCP tools.
 The graph is static source-code evidence, not a runtime trace. In particular,
 `CALLS` relationships can be incomplete, especially for TypeScript.
 
+## Neo4j graph screenshot
+
+Example graph visualization of the `tickets` service and its related code nodes:
+
+![Neo4j graph visualization of the tickets service](./assets/neo4j-database.png)
+
 ## Repository contents
 
 | File or directory | Purpose |
